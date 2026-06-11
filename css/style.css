@@ -86,7 +86,7 @@ div#lefttext{
 	border:1px solid white;
 	padding: 10px 10px;
 	overflow-x: hidden;
-	text-align: right;
+	text-align: left;
 	-moz-transform: translate(0%, -50%);
 	-o-transform: translate(0%, -50%);
   	-ms-transform: translate(0%,-50%);/* IE 9 */
@@ -105,7 +105,7 @@ div#righttext{
 	border:1px solid white;
 	padding: 10px 10px;
 	overflow-x: hidden;
-	text-align: left;
+	text-align: right;
 	-moz-transform: translate(0%, -50%);
 	-o-transform: translate(0%, -50%);
   	-ms-transform: translate(0%,-50%);/* IE 9 */
@@ -115,26 +115,38 @@ div#righttext{
 div#rightbuttons{
 	position:relative;
 	top:50%;
+	left:55%;
+}
+div#leftcollection{
+	position:relative;
+	top:50%;
+	right:0%;
+}
+div#rightcollection{
+	position:relative;
+	top:50%;
+	left:0%;
 }
 div#leftbuttons{
 	position:relative;
 	top:50%;
+	right:55%;
 }
 div#left{
 	position:fixed;
-	top: 0%;
-	width:20%;
+	top: 5%;
+	width:45%;
 	left: 5%;
-	height:95%;
+	height:90%;
 	overflow-x: hidden;
 	text-align: right;
 	}
 div#right{
 	position:fixed;
-	top: 0%;
-	width:20%;
+	top: 5%;
+	width:45%;
 	right: 5%;
-	height:95%;
+	height:90%;
 	overflow-x: hidden;
 	text-align: left;
 	}
@@ -200,15 +212,31 @@ div#rightbuttons{
 	position:fixed;
 	bottom: 26%;
 	text-align: left;
-	width: 45%;
+	width: 90%;
 	left: 5%;
 }
 div#leftbuttons{
 	position:fixed;
 	top:12%;
-	width: 45%;
+	width: 90%;
 	right: 5%;
 	text-align: right;
+}
+div#rightcollection{
+	position:fixed;
+	bottom: 15%;
+	text-align: left;
+	width: 90%;
+	left: 5%;
+	overflow-y: scroll;
+}
+div#leftcollection{
+	position:fixed;
+	top:12%;
+	width: 90%;
+	right: 5%;
+	text-align: right;
+	overflow-y: scroll;
 }
 div#left{
 	position:fixed;
@@ -217,6 +245,7 @@ div#left{
 	left: 5%;
 	height:40%;
 	overflow-x: hidden;
+	overflow-y: scroll;
 	text-align: center;
 	}
 div#right{
@@ -226,6 +255,7 @@ div#right{
 	left: 5%;
 	height:40%;
 	overflow-x: hidden;
+	overflow-y: scroll;
 	text-align: center;
 	}
 div#centernav{

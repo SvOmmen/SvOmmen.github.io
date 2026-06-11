@@ -9,15 +9,17 @@ $(document).ready(function(){
 // Arrays
 	
 const csvphot = [
-{collection: "Leaf Bugs", title: ["Female Leaf Bug","Male Leaf Bug","The Egg"], filename: ["_57A6067","_57A6080","_57A6120"]},
+{collection: "Leaf Bugs", title: ["Female Leaf Bug","Male Leaf Bug","The Egg"], filename: ["IMG_57A6067","IMG_57A6080","IMG_57A6120"]},
 {collection:"Dragons and Damsels", title: ["Dragonfly Shadow","Dragonfly Wings","Dragonfly in the Sun","Dragonfly Face","Damselfly"], filename:["IMG_7007","IMG_7010","IMG_7031","IMG_7041","IMG_7128"]},
-{collection: "Smokey Flowers", title: ["Smokey Flowers 1","Smokey Flowers 2","Smokey Flowers 3"], filename: ["_57A6765","_57A6767","_57A6771"]},
+{collection: "Smokey Flowers", title: ["Smokey Flowers 1","Smokey Flowers 2","Smokey Flowers 3"], filename: ["IMG_57A6765","IMG_57A6767","IMG_57A6771"]},
 {collection: "Flowy Foliage", title: ["Flowy Foliage 1","Flowy Foliage 2","Flowy Foliage 3","Flowy Foliage 4","Flowy Foliage 5","Flowy Foliage 6"], filename: ["IMG_6894","IMG_6898","IMG_6901","IMG_6902","IMG_6907","IMG_6909"]},
-{collection: "Four Petals in the Sun", title: ["Pink Petals 1","Pink Petals 2", "White Petals 1","White Petals 2","White Petals 3","White Petals 4"], filename: ["_57A6653","_57A6655","_57A6659","_57A6669","_57A6677","_57A6684"]},
-{collection: "Daisies", title: ["Daisies 1","Daisies 2","Daisies 3"], filename: ["_57A6820","_57A6828","_57A6830"]},
-{collection: "Dandelion", title: ["Looking up","Untangled"], filename: ["_57A6712","_57A6717"]},
-{collection: "Butter and Eggs", title: ["Butter and Eggs 1","Butter and Eggs 2","Butter and Eggs 3"], filename: ["_57A6735","_57A6737","_57A6745"]},
+{collection: "Four Petals in the Sun", title: ["Pink Petals 1","Pink Petals 2", "White Petals 1","White Petals 2","White Petals 3","White Petals 4"], filename: ["IMG_57A6653","IMG_57A6655","IMG_57A6659","IMG_57A6669","IMG_57A6677","IMG_57A6684"]},
+{collection: "Daisies", title: ["Daisies 1","Daisies 2","Daisies 3"], filename: ["IMG_57A6820","IMG_57A6828","IMG_57A6830"]},
+{collection: "Dandelion", title: ["Looking up","Untangled"], filename: ["IMG_57A6712","IMG_57A6717"]},
+{collection: "Butter and Eggs", title: ["Butter and Eggs 1","Butter and Eggs 2","Butter and Eggs 3"], filename: ["IMG_57A6735","IMG_57A6737","IMG_57A6745"]},
 {collection: "Giants in the Fog", title: ["Giants 1","Giants 2","Giants 3","Giants 4"], filename: ["IMG_7310","IMG_7356","IMG_7385","IMG_7390"]},
+{collection: "Scrumptious", title: ["Scrumptious 1","Scrumptious 2","Scrumptious 3","Scrumptious 4","Scrumptious 5","Scrumptious 6","Scrumptious 7","Scrumptious 8","Scrumptious 9","Scrumptious 10"], filename: ["IMG_8603","IMG_8611","IMG_8613","IMG_8626","IMG_8629","IMG_8631","IMG_8641","IMG_8652","IMG_8656","IMG_8658"]},
+{collection: "Wind in my hair", title: ["Wind in my hair 1","Wind in my hair 2","Wind in my hair 3","Wind in my hair 4","Wind in my hair 5","Wind in my hair 6","Wind in my hair 7"], filename: ["IMG_8681","IMG_8685","IMG_8688","IMG_8690","IMG_8695","IMG_8700","IMG_8718"]},
 ]
 
 const csvprint = [
@@ -145,7 +147,7 @@ document.addEventListener('contextmenu', event => event.preventDefault());
 // galleryphot function
 	function galleryphot(){
 		clearAllDivs();
-			pickdiv = 'centerleft'
+			pickdiv = 'left'
 			newclass = 'info'
 			content=
 			'<div class="cardleft">'+
@@ -155,13 +157,13 @@ document.addEventListener('contextmenu', event => event.preventDefault());
 			'</div>'+
 			'</div>'
 			addContent();
-		pickdiv = 'centerright'
+		pickdiv = 'right'
 		content =   '<div id="righttext"><h3> Photography </h3></div>'+
-					'<div id ="rightbuttons">';
+					'<div id ="rightcollection">';
 		for(coll = 0; coll < lenphotcol; coll++){
 			content += '<button type="button" class="menu" id="collection' + coll +'">'+ csvphot[coll].collection.toString()+ '</button>';
 		};
-		content += '</div>'
+		content += '<BR>'+'<BR>'+'<BR>'+'</div>';
 		addContent();
 		pickdiv = 'centernav'
 		newclass = 'links'
@@ -211,7 +213,7 @@ document.addEventListener('contextmenu', event => event.preventDefault());
 // gallerymono function
 	function gallerymono(){
 		clearAllDivs();
-		pickdiv = 'centerright'
+		pickdiv = 'right'
 			newclass = 'info'
 			content=
 			'<div class="cardright">'+
@@ -221,13 +223,13 @@ document.addEventListener('contextmenu', event => event.preventDefault());
 			'</div>'+
 			'</div>'
 			addContent();
-		pickdiv = 'centerleft'
+		pickdiv = 'left'
 		content =  '<div id="lefttext"><h3> Monoprinting </h3></div>'+
-		           '<div id = "leftbuttons">';
+		           '<div id = "leftcollection">';
 		for(coll=0; coll < lenprintcol; coll++){
 			content += '<button type="button" class="menuleft" id="collection' + coll +'">'+ csvprint[coll].collection.toString()+ '</button>';
 		};
-		content += '</div>'
+		content += '<BR>'+'<BR>'+'<BR>'+'</div>';
 		addContent();
 	pickdiv = 'centernav'
 	newclass = 'links'
