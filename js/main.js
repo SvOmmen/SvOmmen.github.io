@@ -293,7 +293,7 @@ document.addEventListener('contextmenu', event => event.preventDefault());
 			'<p>&emsp;President of the &emsp; <BR> &emsp; <a href="https://svommen.shinyapps.io/PoolTournamentGeneva/">Geneva Pool Association (GPA)</a>&emsp;</p>'			
 			addContent();
 			pickdiv = 'right'
-			content = '<img src = "images/modelevivant.png", width = "80%"></img>'+
+			content = '<img src = "images/modelevivant.PNG", width = "80%"></img>'+
 			'<p>&emsp; Experienced live model &emsp; <BR> &emsp; for ateliers and art projects &emsp;</p>'
 			addContent();
 		$('#centernav').empty();
