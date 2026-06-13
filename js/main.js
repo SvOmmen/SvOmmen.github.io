@@ -95,6 +95,7 @@ document.addEventListener('contextmenu', event => event.preventDefault());
 		   '<button type="button" class="menuleft" id="orderphot">Order Prints</button>'+
 		   '<button type="button" class="menuleft" id="events">Events</button>'+
 		   '<button type="button" class="menuleft" id="portraits">Portraits</button>'+
+		   '<button type="button" class="menuleft" id="contact">Contact</button>'+
 		   '</div>'
 			addContent();
 		pickdiv = 'right'
@@ -104,6 +105,7 @@ document.addEventListener('contextmenu', event => event.preventDefault());
 		   '<button type="button" class="menu" id="ordermono">Order Artworks</button>'+
 		   '<button type="button" class="menu" id="commission">Commission</button>'+
 		   '<button type="button" class="menu" id="workshops">Workshops</button>'+
+		   '<button type="button" class="menu" id="contact2">Contact</button>'+
 		   '</div>'
 			addContent();
 	// titlebutton event
@@ -141,6 +143,14 @@ document.addEventListener('contextmenu', event => event.preventDefault());
 	// portraits event
 	$('#portraits').on('click', function(){
    	portraits();
+	});
+	// contact event
+	$('#contact').on('click', function(){
+   	contact();
+	});
+	// contact2 event
+	$('#contact2').on('click', function(){
+   	contact();
 	});
 	} 	
 	
@@ -278,34 +288,13 @@ document.addEventListener('contextmenu', event => event.preventDefault());
 //titlebutton function
 	function titlebutton(){
 		clearAllDivs();
-		pickdiv = 'center'
-			content = '<h2>Furthermore</h2>'+
-			'<h3>Contact me about</h3>'
-			content=
-			'<div class="otherac1">'+
-			'<a href="www.genevapoolassociation.ch">Geneva Pool Association (GPA)</a>'+
-			'<p><i>President</i><p>'+
-			'<img></img>'+
-			'</div>'+
-			'<div class="otherac2">'+
-				'<ul class="main-nav">'+
-					'<li class="item1">'+
-						'<div class="bg"></div>'+
-					'</li>'+
-					'<li class="item2">'+
-						'<div class="bg"></div>'+
-					'</li>'+
-					'<li class="item3">'+
-						'<div class="bg"></div>'+
-					'</li>'+
-					'<li class="item4">'+
-						'<div class="bg"></div>'+
-					'</li>'+
-					'<li class="item5">'+
-						'<div class="bg"></div>'+
-					'</li>'+
-				'</ul>'+
-			'</div>'
+			pickdiv = 'left'
+			content = '<img src = "images/GPApres.png", width="80%"></img>'+
+			'<p>&emsp;President of the &emsp; <BR> &emsp; <a href="https://svommen.shinyapps.io/PoolTournamentGeneva/">Geneva Pool Association (GPA)</a>&emsp;</p>'			
+			addContent();
+			pickdiv = 'right'
+			content = '<img src = "images/modelevivant.png", width = "80%"></img>'+
+			'<p>&emsp; Experienced live model &emsp; <BR> &emsp; for ateliers and art projects &emsp;</p>'
 			addContent();
 		$('#centernav').empty();
 		$('#centernav').removeAttr("class");
@@ -322,5 +311,23 @@ document.addEventListener('contextmenu', event => event.preventDefault());
 	function back(){
 		clearAllDivs();
 		defaultpage();	
+	}		
+	
+// Contact function
+	function contact(){
+		clearAllDivs();
+		pickdiv = 'center'
+		content = '<p>e-mail: info@sandrienvisualarts.com</p>'+
+		'<p>phone: +33 (FR) 0768753192</p>'+
+		'<p>instagram: @sandrienvo</p>'
+		addContent();
+		pickdiv = 'centernav'
+		newclass = 'links'
+		content = '<button type="button" class="back" id="back">Back</button>'
+		addContent();
+	// Back event
+	$('#back').on('click', function(){
+   	back();
+	});
 	}		
 		
