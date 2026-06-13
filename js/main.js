@@ -294,7 +294,7 @@ document.addEventListener('contextmenu', event => event.preventDefault());
 			addContent();
 			pickdiv = 'right'
 			content = '<img src = "images/modelevivant.PNG", width = "80%"></img>'+
-			'<p>&emsp; Experienced live model &emsp; <BR> &emsp; for ateliers and art projects &emsp;</p>'
+			'<p>&emsp; Live model &emsp; <BR> &emsp; for ateliers and art projects &emsp;</p>'
 			addContent();
 		$('#centernav').empty();
 		$('#centernav').removeAttr("class");
@@ -317,9 +317,36 @@ document.addEventListener('contextmenu', event => event.preventDefault());
 	function contact(){
 		clearAllDivs();
 		pickdiv = 'center'
-		content = '<p>e-mail: info@sandrienvisualarts.com</p>'+
+		content = '<div id="info">'+
+		'<h3> Contact </h3><BR>'+
+		'<p>e-mail: info@sandrienvisualarts.com</p>'+
 		'<p>phone: +33 (FR) 0768753192</p>'+
-		'<p>instagram: @sandrienvo</p>'
+		'<p>instagram: @sandrienvo</p>'+
+		'</div>'
+		addContent();
+		pickdiv = 'centernav'
+		newclass = 'links'
+		content = '<button type="button" class="back" id="back">Back</button>'
+		addContent();
+	// Back event
+	$('#back').on('click', function(){
+   	back();
+	});
+	}	
+
+// Order prints function
+	function ordermono(){
+		clearAllDivs();
+		pickdiv = 'center'
+		content = '<div id="info">'+
+		'<h3> Order Monoprints </h3><BR>'+
+		'<p>Contact me (info@sandrienvisualarts.com) for information about monoprints for sale, including</p>'+
+		'<p>- Sizes</p>'+
+		'<p>- Material</p>'+
+		'<p>- Framing</p>'+
+		'<p>- Pricing</p>'+
+		'<p>- Shipping</p>'+
+		'</div>'
 		addContent();
 		pickdiv = 'centernav'
 		newclass = 'links'
@@ -330,4 +357,109 @@ document.addEventListener('contextmenu', event => event.preventDefault());
    	back();
 	});
 	}		
-		
+			
+	// Commission prints function
+	function commission(){
+		clearAllDivs();
+		pickdiv = 'center'
+		content = '<div id="info">'+
+		'<h3> Commission Monoprints </h3><BR>'+
+		'<p>I offer the possibility to commission monoprints.</p>'+
+		'<p>Contact me (info@sandrienvisualarts.com) to discuss the specifics about your commission. This includes the design, which can be based on existing prints, a photo in your possession, or a new idea for a print (vague or concrete). Additionally, the material can be tailored to your preference, such as a specific type or quality of paper, or even textile.</p>'+
+		'<p>Feel free to start the conversation and we will find the project together.</p>'+ 
+		'</div>'
+		addContent();
+		pickdiv = 'centernav'
+		newclass = 'links'
+		content = '<button type="button" class="back" id="back">Back</button>'
+		addContent();
+	// Back event
+	$('#back').on('click', function(){
+   	back();
+	});
+	}		
+	
+	// workshops function
+	function workshops(){
+		clearAllDivs();
+		pickdiv = 'center'
+		content = '<div id="info">'+
+		'<h3> Book a Workshop </h3><BR>'+
+		'<p>I offer the opportunity to learn the specifics of monoprinting using a gelplate.</p>'+
+		'<p>We will get into the possibilities and the techniques I have developed for myself and we will discuss technical topics such as color, as well as creative topics of freedom and purposeful limitation. At the end of the workshop, the participant takes home their own print(s) which may be based on preconceived projects</p>'+
+		'<p>Contact me (info@sandrienvisualarts.com) for the organization of a course, the desired duration and location, as well as language (English, Dutch, French, Italian or German).</p>'+
+		'</div>'
+		addContent();
+		pickdiv = 'centernav'
+		newclass = 'links'
+		content = '<button type="button" class="back" id="back">Back</button>'
+		addContent();
+	// Back event
+	$('#back').on('click', function(){
+   	back();
+	});
+	}		
+
+	// Photo order function
+	function orderphot(){
+		clearAllDivs();
+		pickdiv = 'center'
+		content = '<div id="info">'+
+		'<h3> Order Photos </h3><BR>'+
+		'<p>Contact me (info@sandrienvisualarts.com) for information about ordering photos, including</p>'+
+		'<p>- Sizes</p>'+
+		'<p>- Material</p>'+
+		'<p>- Framing</p>'+
+		'<p>- Pricing</p>'+
+		'<p>- Shipping</p>'+
+		'</div>'
+		addContent();
+		pickdiv = 'centernav'
+		newclass = 'links'
+		content = '<button type="button" class="back" id="back">Back</button>'
+		addContent();
+	// Back event
+	$('#back').on('click', function(){
+   	back();
+	});
+	}		
+	// Events function
+	function events(){
+		clearAllDivs();
+		pickdiv = 'center'
+		content = '<div id="info">'+
+		'<h3> Cover your Event </h3><BR>'+
+		'<p>I am available to take photos of your event, such as your graduation, anniversary, reception or conference.</p>'+
+		'<p>Contact me (info@sandrienvisualarts.com) to discuss the specifics of your event, your expectations of the spread and my rates.</p>'+
+		'</div>'
+		addContent();
+		pickdiv = 'centernav'
+		newclass = 'links'
+		content = '<button type="button" class="back" id="back">Back</button>'
+		addContent();
+	// Back event
+	$('#back').on('click', function(){
+   	back();
+	});
+	}		
+	// portraits function
+	function portraits(){
+		clearAllDivs();
+		pickdiv = 'center'
+		content = '<div id="info">'+
+		'<h3> Portraits </h3><BR>'+
+		'<p>I propose to take authentic portraits of you and your loved ones, including your pets.</p>'+
+		'<p>Contact me (info@sandrienvisualarts.com) about your ideas and expectations.</p>'+
+		'</div>'
+		addContent();
+		pickdiv = 'centernav'
+		newclass = 'links'
+		content = '<button type="button" class="back" id="back">Back</button>'
+		addContent();
+	// Back event
+	$('#back').on('click', function(){
+   	back();
+	});
+	}		
+
+	

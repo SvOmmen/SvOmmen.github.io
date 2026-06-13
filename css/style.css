@@ -60,6 +60,14 @@ div#center{
 	height:100%;
 	text-align: center;
 }
+div#info{
+	position:fixed;
+	top: 5%;
+	left:5%;
+	width:90%;
+	height:60%;
+	border:1px solid white;
+}
 
 @media only screen and (orientation: landscape) {
 div#centerleft{
